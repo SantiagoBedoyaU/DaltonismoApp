@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Prueba de Visión de Color</string>
+    <string name="welcome_message">¡Bienvenido! Esta prueba evalúa tu percepción del color para identificar posibles tipos de daltonismo. Presiona el botón para comenzar.</string>
+    <string name="start_test">Iniciar Prueba</string>
+    <string name="next">Siguiente</string>
+    <string name="restart">Reiniciar</string>
+    <string name="your_score">Tu Puntaje:</string>
+    <string name="analysis_result">Resultado del Análisis:</string>
+</resources>
