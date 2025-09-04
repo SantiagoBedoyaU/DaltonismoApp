@@ -45,6 +45,7 @@ public class TestActivity extends AppCompatActivity {
         nextButton = findViewById(R.id.nextButton);
 
         questions = ColorData.getAllQuestions();
+        Collections.shuffle(questions);
 
         loadQuestion();
 
